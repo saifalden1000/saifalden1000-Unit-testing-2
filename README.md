@@ -1,2 +1,4 @@
-# saifalden1000-Unit-testing-2
-Assignment repo for assignment/1-11 (Unit testing 2)
+# Unit Testing Assignment
+
+Name: Seif Mohamed
+Group / ID: NET-G3
